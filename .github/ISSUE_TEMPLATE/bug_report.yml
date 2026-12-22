@@ -1,0 +1,98 @@
+name: Bug report
+description: Something in CursorCage doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The details below are what usually make a bug reproducible,
+        so please fill in as much as you can.
+
+        **Cursor stuck right now?** Press Alt+Tab, or start CursorCage again.
+
+        **Before you paste anything:** paths such as `C:\Users\yourname\AppData\Roaming\CursorCage\settings.json`
+        contain your Windows username. Issues are public and permanent, so please replace your username
+        with `USERNAME` in anything you paste (paths, settings, screenshots).
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Run `winver` and copy the version and build.
+      placeholder: Windows 11 24H2 (build 26100)
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: CursorCage version
+      description: Right-click CursorCage.exe → Properties → Details.
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: monitors
+    attributes:
+      label: Monitors
+      description: How many, with which resolution and scaling, and how are they arranged?
+      placeholder: 2 monitors, 2560x1440 at 100% (main) and 1920x1080 at 125% on the right
+    validations:
+      required: true
+
+  - type: input
+    id: game
+    attributes:
+      label: Game or app, and how it runs
+      description: Borderless, windowed or exclusive fullscreen? Does it run as administrator?
+      placeholder: Game name, borderless windowed, not as administrator
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Lock mode
+      options:
+        - Whole monitor
+        - Game window
+        - Lock-now hotkey
+        - Not related to a lock
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Added the game and chose Whole monitor
+        2. Switched to the game
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead? Screenshots help (blank out your username).
+    validations:
+      required: true
+
+  - type: textarea
+    id: settings
+    attributes:
+      label: settings.json (optional)
+      description: |
+        It's in `%APPDATA%\CursorCage`. Replace your username with `USERNAME` first.
+      render: json
