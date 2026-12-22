@@ -116,8 +116,8 @@ namespace CursorCage
             Theme.Fill(g, info, 12, Color.FromArgb(0x15, 0x18, 0x2B));
             Theme.Stroke(g, info, 12, Color.FromArgb(0x26, 0x2A, 0x48));
             Theme.Glyph(g, Theme.GShield, 18, Theme.Ok, new RectangleF(info.X + 14, info.Y + 14, 24, 24));
-            Theme.Text(g, "Uses only the standard Windows ClipCursor API", Theme.Ui(12.5f, true), Theme.Fg, new RectangleF(info.X + 48, info.Y + 12, info.Width - 60, 20));
-            Theme.Text(g, "No injection, no memory reads, no game files touched.", Theme.Ui(11.5f), Theme.SubText, new RectangleF(info.X + 48, info.Y + 34, info.Width - 60, 18));
+            Theme.Text(g, "Locks with the standard Windows ClipCursor API", Theme.Ui(12.5f, true), Theme.Fg, new RectangleF(info.X + 48, info.Y + 12, info.Width - 60, 20));
+            Theme.Text(g, "No injection or memory reads. Win-key release uses a keyboard hook.", Theme.Ui(11.5f), Theme.SubText, new RectangleF(info.X + 48, info.Y + 34, info.Width - 60, 18));
             Theme.Text(g, "Settings: " + WinUtil.PublicPath(Settings.FilePath), Theme.Ui(11), Theme.Faint, new RectangleF(info.X + 48, info.Y + 56, info.Width - 60, 18));
         }
 
