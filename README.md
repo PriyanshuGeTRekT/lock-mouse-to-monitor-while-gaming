@@ -7,7 +7,7 @@
 **Lock your mouse to one monitor while gaming on Windows.**<br>
 A small tray app that keeps the cursor on your game's screen while the game is in front, and frees it when you Alt+Tab.
 
-**[Download](https://github.com/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming/releases/latest/download/CursorCage.exe)** · [FAQ](#faq) · [Report a bug](https://github.com/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming/issues/new?template=bug_report.yml)
+**[Download](https://github.com/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming/releases/latest/download/CursorCage.exe)** · [Video guide](https://youtu.be/Nv9hBFilU28) · [FAQ](#faq) · [Report a bug](https://github.com/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming/issues/new?template=bug_report.yml)
 
 [![Latest release](https://img.shields.io/github/v/release/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming?style=flat-square&color=22D3EE)](https://github.com/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming/total?style=flat-square&color=22D3EE)](https://github.com/PriyanshuGeTRekT/lock-mouse-to-monitor-while-gaming/releases)
@@ -52,7 +52,11 @@ It needs the .NET Framework 4.8, which up-to-date Windows 10 and 11 already incl
 > **Windows SmartScreen:** CursorCage isn't code-signed, so the first time you run it Windows may show
 > *"Windows protected your PC"*. Click **More info**, then **Run anyway**. The full source is in this repo, so you can also build it yourself.
 
-<!-- VIDEO -->
+## Watch the guide
+
+<a href="https://youtu.be/Nv9hBFilU28"><img src="https://img.youtube.com/vi/Nv9hBFilU28/maxresdefault.jpg" width="560" alt="Watch the video guide"></a>
+
+Prefer it short? Watch the Shorts: [Short #1](https://youtube.com/shorts/rc3a-0LDvws) · [Short #2](https://youtube.com/shorts/yf2EdAVL86E)
 
 ## Screenshots
 
